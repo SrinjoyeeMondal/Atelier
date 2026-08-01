@@ -1,0 +1,49 @@
+# FastAPI core
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy>=2.0.25
+alembic>=1.13.1
+# psycopg2-binary requires C++ compiler on Windows
+# Use psycopg (pure Python) or asyncpg instead
+asyncpg>=0.29.0  # Pure Python PostgreSQL driver
+
+# Pydantic
+pydantic>=2.5.3
+pydantic-settings>=2.1.0
+
+# AI/LLM
+openai>=1.10.0
+anthropic>=0.18.0
+
+# Image generation providers
+replicate>=0.22.0
+# stability-sdk==0.8.4  # Commented out due to grpcio-tools dependency issue
+# Use Stability AI REST API instead (implemented in image_generation.py)
+
+# Utilities
+python-dotenv>=1.0.0
+httpx>=0.26.0
+aiofiles>=23.2.1
+# pillow>=10.4.0  # Optional - only needed for Stability AI image processing
+
+# Export
+# reportlab==4.0.9  # Requires C++ compiler
+# python-pptx==0.6.23
+# Using alternative pure-Python libraries
+fpdf2>=2.7.9  # Pure Python PDF generation
+python-pptx>=0.6.23  # This one should work
+
+# CORS
+python-jose[cryptography]>=3.3.0
+# passlib[bcrypt]==1.7.4  # bcrypt requires C++ compiler
+passlib>=1.7.4  # Without bcrypt extra
+
+# Redis (for caching/queue)
+redis>=5.0.1
+celery>=5.3.6
+
+# Logging
+loguru>=0.7.2
