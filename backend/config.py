@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     STABILITY_API_KEY: str = ""
     
     # Database
-    DATABASE_URL: str = "postgresql+asyncpg://user:password@localhost:5432/gamma_db"
+    DATABASE_URL: str = "sqlite:///./atelier.db"
     
     # Redis
     REDIS_URL: str = "redis://localhost:6379/0"
